@@ -1,0 +1,71 @@
+/* COLORS ONLY — HAPPY SUNDAY WHITE & BLUE THEME */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* BACKGROUND */
+body, .App {
+  background: linear-gradient(to bottom, #f8fafc, #e0f2fe, #0ea5e9);
+  min-height: 100vh;
+}
+
+/* TEXT COLORS */
+h1, h2, h3, h4, h5, h6 {
+  color: #1e40af !important; /* Deep blue */
+}
+
+p, li, span, input, textarea {
+  color: #1e3a8a !important; /* Rich navy */
+}
+
+/* HERO TEXT */
+.hero h1 {
+  color: #1e40af;
+  text-shadow: 0 2px 4px rgba(30, 64, 175, 0.2);
+}
+
+.hero p {
+  color: #0369a1;
+}
+
+/* INPUTS & PLACEHOLDERS */
+input, textarea {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 1px solid #7dd3fc !important;
+  color: #1e3a8a !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #0ea5e9 !important;
+  font-style: italic;
+}
+
+/* BUTTON */
+button {
+  background: #ea580c !important; /* Orange accent */
+  color: white !important;
+}
+
+button:hover {
+  background: #c2410c !important;
+}
+
+/* CARDS */
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #bae6fd;
+}
+
+/* FOOTER */
+footer {
+  background: #0c4a6e;
+  color: #e0f2fe;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
